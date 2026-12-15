@@ -1,4 +1,4 @@
-package ec.edu.uce.ia.vehiculo.infraestructure.interceptor;
+package ec.edu.uce.ka.vehiculo.infraestructure.interceptor;
 
 import java.lang.annotation.ElementType;
 import java.lang.annotation.Retention;

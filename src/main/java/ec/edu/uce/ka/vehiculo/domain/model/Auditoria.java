@@ -1,4 +1,4 @@
-package ec.edu.uce.ia.vehiculo.domain.model;
+package ec.edu.uce.ka.vehiculo.domain.model;
 
 import java.time.LocalDateTime;
 

@@ -1,10 +1,10 @@
-package ec.edu.uce.ia.vehiculo.infraestructure.interceptor;
+package ec.edu.uce.ka.vehiculo.infraestructure.interceptor;
 
 import java.time.LocalDate;
 import java.time.LocalDateTime;
 
-import ec.edu.uce.ia.vehiculo.domain.model.Auditoria;
-import ec.edu.uce.ia.vehiculo.domain.repository.AuditoriaRepository;
+import ec.edu.uce.ka.vehiculo.domain.model.Auditoria;
+import ec.edu.uce.ka.vehiculo.domain.repository.AuditoriaRepository;
 import jakarta.inject.Inject;
 import jakarta.interceptor.AroundInvoke;
 import jakarta.interceptor.Interceptor;

@@ -1,7 +1,7 @@
-package ec.edu.uce.ia.vehiculo.infraestructure.persistence.repository;
+package ec.edu.uce.ka.vehiculo.infraestructure.persistence.repository;
 
-import ec.edu.uce.ia.vehiculo.domain.model.Auditoria;
-import ec.edu.uce.ia.vehiculo.domain.repository.AuditoriaRepository;
+import ec.edu.uce.ka.vehiculo.domain.model.Auditoria;
+import ec.edu.uce.ka.vehiculo.domain.repository.AuditoriaRepository;
 import jakarta.enterprise.context.ApplicationScoped;
 import jakarta.inject.Inject;
 import jakarta.persistence.EntityManager;

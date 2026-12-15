@@ -1,10 +1,10 @@
-package ec.edu.uce.ia.vehiculo.application;
+package ec.edu.uce.ka.vehiculo.application;
 
 import java.util.List;
 
-import ec.edu.uce.ia.vehiculo.domain.model.Vehiculo;
-import ec.edu.uce.ia.vehiculo.domain.repository.VehiculoRepository;
-import ec.edu.uce.ia.vehiculo.infraestructure.interceptor.Auditar;
+import ec.edu.uce.ka.vehiculo.domain.model.Vehiculo;
+import ec.edu.uce.ka.vehiculo.domain.repository.VehiculoRepository;
+import ec.edu.uce.ka.vehiculo.infraestructure.interceptor.Auditar;
 import jakarta.enterprise.context.ApplicationScoped;
 import jakarta.inject.Inject;
 import jakarta.transaction.Transactional;

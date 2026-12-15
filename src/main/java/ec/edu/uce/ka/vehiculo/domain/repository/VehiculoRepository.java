@@ -1,8 +1,8 @@
-package ec.edu.uce.ia.vehiculo.domain.repository;
+package ec.edu.uce.ka.vehiculo.domain.repository;
 
 import java.util.List;
 
-import ec.edu.uce.ia.vehiculo.domain.model.Vehiculo;
+import ec.edu.uce.ka.vehiculo.domain.model.Vehiculo;
 
 public interface VehiculoRepository {
 
